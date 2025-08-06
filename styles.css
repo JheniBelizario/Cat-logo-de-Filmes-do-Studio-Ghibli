@@ -1,0 +1,249 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #EAF4F4; /* azul bem clarinho */
+  color: #0D3B66; /* azul escuro para texto */
+  padding-bottom: 100px; /* espaço para rodapé */
+}
+
+header {
+  background-color: #0D3B66; /* azul escuro */
+  color: white;
+  padding: 20px 0 10px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.search-bar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 10px 20px;
+  background-color: #1E81B0; /* azul médio */
+  border-radius: 0 0 10px 10px;
+}
+
+.search-bar input[type="text"] {
+  padding: 10px;
+  width: 300px;
+  max-width: 90%;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.search-bar button {
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #0D3B66; /* azul escuro */
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.search-bar button:hover {
+  background-color: #145374; /* azul escuro mais claro no hover */
+}
+
+main {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+#resultado {
+  margin-top: 30px;
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(13, 59, 102, 0.2); /* sombra azulada */
+  text-align: center; /* centraliza texto e imagem */
+  color: #0D3B66; /* texto em azul escuro */
+}
+
+#resultado h3 {
+  margin-bottom: 10px;
+  color: #0D3B66;
+}
+
+#resultado img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  box-shadow: 0 4px 8px rgba(13, 59, 102, 0.4);
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+footer {
+  background-color: #0D3B66; /* azul escuro */
+  color: white;
+  text-align: center;
+  padding: 15px 10px;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  font-size: 14px;
+}
+
+
+/* Esconde o menu de navegação por padrão */
+.nav-menu {
+  display: none;
+  flex-direction: column;
+  background-color: #1E81B0;
+  position: absolute;
+  top: 70px; /* ajuste conforme altura do header */
+  right: 20px;
+  border-radius: 6px;
+  box-shadow: 0 4px 8px rgba(13,59,102,0.3);
+  z-index: 1000;
+}
+
+.nav-menu a {
+  color: white;
+  padding: 12px 20px;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+.nav-menu a:last-child {
+  border-bottom: none;
+}
+
+.nav-menu a:hover {
+  background-color: #145374;
+}
+
+/* Estilo das três linhas do hambúrguer */
+.menu-hamburguer {
+  width: 30px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  height: 22px;
+  margin-left: auto;
+  margin-right: 20px;
+}
+
+.menu-hamburguer .linha {
+  height: 3px;
+  background-color: white;
+  border-radius: 2px;
+}
+
+/* Exibe o menu quando ativo */
+.nav-menu.active {
+  display: flex;
+}
+
+
+.sobre-ghibli {
+  background-color: #d6eaff;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.sobre-ghibli h2 {
+  font-size: 2em;
+  color: #145374;
+  margin-bottom: 30px;
+}
+
+.cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.card {
+  background-color: #ffffff;
+  border: 2px solid #1e81b0;
+  border-radius: 12px;
+  padding: 20px;
+  width: 300px;
+  box-shadow: 0 4px 8px rgba(20, 83, 116, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h3 {
+  color: #1e81b0;
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #333;
+  font-size: 1em;
+  line-height: 1.4em;
+}
+
+.timeline {
+  max-width: 600px;
+  margin: 60px auto;
+  padding: 20px;
+  border-left: 4px solid #1E81B0;
+  position: relative;
+  background-color: #f0f8ff;
+  border-radius: 10px;
+}
+
+.timeline h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #0D3B66;
+}
+
+.timeline-item {
+  margin-bottom: 30px;
+  position: relative;
+  padding-left: 20px;
+}
+
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -9px;
+  top: 5px;
+  width: 16px;
+  height: 16px;
+  background-color: #1E81B0;
+  border-radius: 50%;
+  border: 3px solid white;
+  box-shadow: 0 0 0 2px #1E81B0;
+}
+
+.year {
+  font-weight: bold;
+  color: #1E81B0;
+}
+
+.content {
+  background-color: #A9D6E5;
+  padding: 10px 15px;
+  border-radius: 8px;
+  margin-top: 5px;
+}
+
+

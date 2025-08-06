@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Studio Ghibli - Buscar Filme</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+    <h1>Studio Ghibli - Busca de Filmes</h1>
+
+    <div class="menu-hamburguer" id="menuHamburguer">
+        <div class="linha"></div>
+        <div class="linha"></div>
+        <div class="linha"></div>
+    </div>
+
+    <nav class="nav-menu" id="navMenu">
+        <a href="#">Início</a>
+        <a href="#">Filmes</a>
+        <a href="#">Sobre</a>
+        <a href="#">Contato</a>
+    </nav>
+
+    <div class="search-bar">
+        <input type="text" id="filme" placeholder="Digite o nome exato do filme">
+        <button id="buscar">Buscar</button>
+    </div>
+    </header>
+
+  <main>
+    <div id="resultado"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+
+<section class="sobre-ghibli">
+  <h2>Sobre o Studio Ghibli</h2>
+
+  <div class="cards-container">
+    <div class="card">
+      <h3>O que é o Studio Ghibli?</h3>
+      <p>É um estúdio de animação japonês conhecido por filmes encantadores como "A Viagem de Chihiro" e "Meu Amigo Totoro".</p>
+    </div>
+
+    <div class="card">
+      <h3>Como tudo começou?</h3>
+      <p>O Studio Ghibli foi fundado em 1985 pelos diretores Hayao Miyazaki e Isao Takahata após o sucesso do filme "Nausicaä do Vale do Vento".</p>
+    </div>
+
+    <div class="card">
+      <h3>Curiosidade</h3>
+      <p>"A Viagem de Chihiro" foi o primeiro (e único, até hoje) filme de animação não falado em inglês a ganhar o Oscar de Melhor Animação.</p>
+    </div>
+  </div>
+</section>
+
+<section class="timeline">
+  <h2>Linha do Tempo - Filmes do Studio Ghibli</h2>
+  <div class="timeline-item">
+    <span class="year">1986</span>
+    <div class="content">Castelo no Céu</div>
+  </div>
+  <div class="timeline-item">
+    <span class="year">1988</span>
+    <div class="content">Meu Amigo Totoro</div>
+  </div>
+  <div class="timeline-item">
+    <span class="year">1989</span>
+    <div class="content">O Serviço de Entregas da Kiki</div>
+  </div>
+  <div class="timeline-item">
+    <span class="year">2001</span>
+    <div class="content">A Viagem de Chihiro</div>
+  </div>
+  <div class="timeline-item">
+    <span class="year">2004</span>
+    <div class="content">O Castelo Animado</div>
+  </div>
+  <div class="timeline-item">
+    <span class="year">2008</span>
+    <div class="content">Ponyo</div>
+  </div>
+</section>
+
+<footer>
+    <p>© 2025 Studio Ghibli</p>
+  </footer>
+
+</html>
